@@ -184,6 +184,21 @@ radial-gradient(ellipse at 50% 100%,rgba(249,218,174,.28),transparent 48%);z-ind
  .wish-box{padding:32px 22px}
 }
 
+
+/* FIX: keep decorative layers visible above section backgrounds */
+.section{isolation:isolate;position:relative}
+.section:before{content:"";position:absolute;inset:14px 12px;border:1px solid rgba(210,173,139,.72);pointer-events:none;z-index:0;box-shadow:inset 0 0 0 5px rgba(210,173,139,.06),inset 0 0 0 7px rgba(210,173,139,.2)}
+.section:after{content:"❦   ✧";position:absolute;right:22px;top:20px;font:30px "Abhaya Libre",serif;letter-spacing:8px;color:rgba(215,174,140,.78);z-index:2;pointer-events:none}
+.section .inner{position:relative;z-index:1}
+.dark-section{background-color:#32151f;background-image:radial-gradient(ellipse at 50% 0%,rgba(171,103,92,.3),transparent 60%),repeating-linear-gradient(135deg,transparent 0 15px,rgba(238,207,176,.035) 15px 16px)}
+.paper-section{background-color:#f4e5d5;background-image:radial-gradient(ellipse at 0 0,rgba(181,132,94,.23),transparent 45%),radial-gradient(ellipse at 100% 100%,rgba(181,132,94,.2),transparent 45%),repeating-linear-gradient(45deg,transparent 0 12px,rgba(135,91,62,.045) 12px 13px)}
+.event-card{outline:1px solid #bd946f;outline-offset:5px;box-shadow:0 15px 30px rgba(45,20,20,.14)}
+.rsvp-form{outline:1px solid rgba(219,181,147,.65);outline-offset:5px;background:linear-gradient(145deg,#602b38,#35141f)}
+.person{border:1px solid rgba(218,183,145,.45);background:radial-gradient(ellipse at 50% 0%,rgba(222,183,145,.14),transparent 70%)}
+.thanks{background:radial-gradient(ellipse at 50% 0%,#8d4b55,#5c2635 55%,#32131e);background-image:repeating-linear-gradient(45deg,transparent 0 13px,rgba(255,226,196,.04) 13px 14px),radial-gradient(ellipse at 50% 0%,#8d4b55,#5c2635 55%,#32131e)}
+.thanks:before{inset:14px;border:1px solid #d8b89b;outline:1px solid rgba(216,184,155,.4);outline-offset:6px}
+@media(max-width:620px){.section:before{inset:10px}.section:after{right:14px;top:13px;font-size:24px}}
+
 </style></head>
 <body>
 <div class="cover texture" id="cover"><div class="cover-content"><div class="cover-kicker">The Wedding Of</div><div class="cover-title">Dimas <em>&amp;</em><br>Rani</div><div class="cover-date">28 · 03 · 2027</div><div class="envelope" aria-hidden="true"><div class="env-back"></div><div class="env-flap"></div><div class="env-fold"></div><div class="seal">D<span style="font-size:18px">&amp;</span>R</div></div><div class="cover-kicker">Kepada Yth. Bapak/Ibu/Saudara/i</div><div class="recipient"><b>Tamu Undangan</b>Dengan penuh hormat, kami mengundang Anda untuk hadir di hari bahagia kami.</div><button class="open-btn" onclick="openInvitation()">Ketuk Amplop Untuk Membuka</button><div class="cover-note">Mohon maaf jika terdapat kesalahan penulisan nama &amp; gelar</div></div></div>
