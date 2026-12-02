@@ -28,12 +28,58 @@ section{padding:86px 22px;position:relative}.wrap{width:min(100%,820px);margin:a
 /* decorative pattern */
 .pattern{height:16px;background:repeating-linear-gradient(135deg,transparent 0 8px,#c8a66a88 8px 9px,transparent 9px 17px);opacity:.55}.footer{padding:65px 20px;text-align:center;background:var(--deep);color:var(--cream)}.footer strong{display:block;font:48px 'Cormorant Garamond',serif;color:var(--gold);font-weight:400;margin:16px}.footer p{font-size:10px;letter-spacing:.12em;color:#c4cebf}.fade{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.fade.visible{opacity:1;transform:none}.up{position:fixed;right:17px;bottom:17px;z-index:9;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;text-decoration:none;background:var(--gold);color:var(--deep);box-shadow:0 5px 20px #0003}.music-note{position:fixed;left:17px;bottom:17px;z-index:9;border:1px solid var(--gold);border-radius:30px;padding:11px 14px;background:var(--forest);color:var(--gold2);font-size:9px;letter-spacing:.1em}
 @media(max-width:620px){.nav{display:none}.topbar{padding:12px 18px}.hero{min-height:76svh}.couples{grid-template-columns:1fr 35px 1fr;gap:0}.avatar{width:88px;height:88px;font-size:40px}.person{padding:20px 3px}.person h4{font-size:22px}.person p{font-size:9px}.amp{font-size:30px}.event-grid{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr}.timebox{width:72px}.timebox b{font-size:36px}section{padding:68px 18px}.opening-card{padding:35px 12px}}
+
+/* Qinvi-inspired burgundy & ivory editorial theme */
+:root{--forest:#4b1721;--deep:#2b0c13;--moss:#71313a;--gold:#a85c4b;--gold2:#e8c9b7;--cream:#fff8ef;--paper:#f7eee5;--text:#54232a;--muted:#92766e}
+body{background:var(--paper);color:var(--text)}
+.opening{background:radial-gradient(ellipse at 50% 38%,#71313a 0,#4b1721 48%,#2b0c13 100%)}
+.opening:before{inset:15px;border:1px solid #d9a996aa}
+.opening:after{inset:24px;border:1px solid #d9a99655}
+.opening .crest{background:#8f413e;border:1px solid #e6c5b1;color:#f7e8dc;box-shadow:0 0 0 5px #e6c5b122,0 0 0 12px #e6c5b111}
+.opening h1{color:#fff4e9;text-shadow:0 2px 20px #16070a66}
+.opening h1 em,.gold{color:#e3bba4}
+.opening .date{color:#f0d7c8}
+.opening .btn{border-color:#e3bba4;color:#fff4e9}
+.opening .btn:hover{background:#e3bba4;color:#3b1019}
+.topbar{background:#3b111bF2;border-bottom:1px solid #d6a18d66}
+.brand{color:#f1d4c4}.topbar small{color:#e9d5ca}
+.nav a{color:#f4e7df}
+.hero{background:linear-gradient(145deg,#2b0c13,#5a1c2a 55%,#3b111b);color:#fff7ef}
+.hero:before{border:1px solid #e2b9a277;inset:15px}
+.hero:after{border-color:#e2b9a255;box-shadow:0 0 0 18px #e2b9a20c,0 0 0 42px #e2b9a209,0 0 0 75px #e2b9a206}
+.hero-date,.hero .ornament{color:#e9c5b1}
+.dark{background:#4b1721;color:#fff5ec}
+.dark .lead,.dark .person p{color:#e6d1c7}
+.verse{color:#e8bda8}.verse-ref{color:#e1c6b8}
+.rule:before,.rule:after{background:#d8a18b88}
+.avatar{background:radial-gradient(circle at 35% 30%,#fff1df,#d9b9a2 80%);border-color:#b87560;color:#4b1721;outline-color:#d9a99622}
+.amp{color:#e4b79f}
+.timebox{border-color:#d7a18c88;background:#ffffff08}
+.timebox b{color:#edc2aa}
+.event{background:#fff9f2;border-color:#c88b78;box-shadow:0 14px 35px #4b17210d}
+.event .symbol{color:#a85c4b}.event h4{color:#54232a}.event p{color:#92766e}.event strong,.event .time{color:#54232a}
+.calendar .btn{color:#54232a;border-color:#a85c4b}
+.calendar .btn:hover{background:#a85c4b;color:#fff8ef}
+.timeline:before{background:#d5a08d88}.moment:before{background:#e1b49e;box-shadow:0 0 0 5px #e1b49e22}
+.moment b{color:#edc1aa}.moment p{color:#ead8ce}
+.feature{border-color:#d7a18c66}.feature span{color:#e8bda8}.feature p{color:#e6d1c7}
+.gift-card{background:#fff9f2;border-color:#c88b78}.gift-card .seal{border-color:#b87560;color:#a85c4b}
+.gift-card h4{color:#54232a}.gift-card p{color:#92766e}
+.rsvp-box{border-color:#d7a18c88}
+.rsvp-box input,.rsvp-box select,.rsvp-box textarea{background:#fff9f2;border-color:#c88b78;color:#54232a}
+.rsvp-box button{background:#b87560;color:#fff8ef}
+.hint{color:#ead8ce}
+.footer{background:#2b0c13;color:#fff5ec}.footer strong{color:#edc1aa}
+.pattern{background:repeating-linear-gradient(135deg,transparent 0 8px,#a85c4b88 8px 9px,transparent 9px 17px)}
+.music-note{background:#3b111b;color:#f1d4c4;border-color:#d7a18c}
+.up{background:#b87560;color:#fff8ef}
+
 </style>
 </head>
 <body>
 <div class="opening" id="opening"><div class="opening-card"><div class="kicker">Undangan Pernikahan</div><div class="crest">❦</div><div class="kicker">The Wedding of</div><h1>Dimas <em>&amp;</em><br>Rani</h1><div class="date">28 · 03 · 2027</div><div class="ornament">✧ ❧ ✧</div><p class="to">Kepada Yth.<br>Bapak/Ibu/Saudara/i<br><span style="color:var(--gold2)">Dengan hormat, kami mengundang Anda</span></p><button class="btn" onclick="openInvite()">✧ &nbsp; Buka Undangan</button></div></div>
 <div class="topbar"><div class="brand">D <span class="gold">&amp;</span> R</div><small>Wedding Invitation · 2027</small><nav class="nav"><a href="#home">Home</a><a href="#couple">Mempelai</a><a href="#event">Acara</a><a href="#story">Kisah</a><a href="#rsvp">RSVP</a></nav></div>
-<header class="hero" id="home"><div class="hero-inner"><div class="kicker">The Wedding Celebration</div><div class="ornament">❧</div><div class="hero-sub">A new chapter begins</div><h2>Dimas <em>&amp;</em><br>Rani</h2><div class="hero-date">28 · MARET · 2027</div><div class="ornament">✧</div><div class="hero-sub">Save the date</div></div></header>
+<header class="hero" id="home"><div class="hero-inner"><div class="kicker">The Wedding Invitation</div><div class="ornament">❧</div><div class="hero-sub">A timeless love story</div><h2>Dimas <em>&amp;</em><br>Rani</h2><div class="hero-date">28 · MARET · 2027</div><div class="ornament">✧</div><div class="hero-sub">Together with our families</div></div></header>
 <div class="pattern"></div>
 <section class="fade"><div class="wrap"><div class="eyebrow">Assalamu’alaikum Warahmatullahi Wabarakatuh</div><h3 class="section-title">Dengan memohon ridha Allah SWT</h3><p class="lead">Dengan penuh rasa syukur atas karunia dan kasih sayang-Nya, kami bermaksud menyelenggarakan pernikahan. Merupakan kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p><div class="rule">❦</div><div class="verse">“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan-pasangan untukmu agar kamu merasa tenteram.”</div><div class="verse-ref">QS. Ar-Rum: 21</div></div></section>
 <section class="dark fade" id="couple"><div class="wrap"><div class="eyebrow">The Bride &amp; The Groom</div><h3 class="section-title">Kedua Mempelai</h3><p class="lead">Dengan segala kerendahan hati, izinkan kami memperkenalkan kedua mempelai.</p><div class="couples"><div class="person"><div class="avatar">D</div><h4>Dimas Alfin Ariyanto</h4><p>Putra dari keluarga besar<br>Mohon doa restu</p></div><div class="amp">&amp;</div><div class="person"><div class="avatar">R</div><h4>Rani</h4><p>Putri dari keluarga besar<br>Mohon doa restu</p></div></div><div class="rule">✧ ❦ ✧</div></div></section>
