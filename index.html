@@ -91,6 +91,27 @@ radial-gradient(ellipse at 50% 100%,rgba(249,218,174,.28),transparent 48%);z-ind
 .event-card{border:1px solid #b58a63;box-shadow:0 12px 28px #4b19261a}
 @media(max-width:620px){.hero{min-height:100svh;background-position:center}.hero-content{padding:45px 22px}.hero h1{font-size:clamp(66px,17vw,100px)}}
 
+
+/* Gentle living landscape motion: drifting mist, shimmering waterfall and swaying canopy */
+.hero{background-size:100% 108%;animation:landscapeBreath 22s ease-in-out infinite alternate}
+.hero:before{animation:mistDrift 18s ease-in-out infinite alternate}
+.hero:after{
+ background:
+   repeating-linear-gradient(101deg,transparent 0 9px,rgba(255,255,255,.13) 10px,transparent 12px 19px),
+   linear-gradient(180deg,transparent 20%,rgba(255,255,255,.12) 47%,rgba(205,239,241,.20) 55%,transparent 72%),
+   radial-gradient(ellipse at 50% 57%,rgba(196,239,243,.26),transparent 25%),
+   linear-gradient(180deg,transparent 75%,rgba(52,31,18,.2)),
+   radial-gradient(ellipse at 50% 100%,rgba(249,218,174,.28),transparent 48%);
+ background-size:100% 180%,100% 100%,100% 100%,100% 100%,100% 100%;
+ background-position:0 0,0 0,0 0,0 0,0 0;
+ animation:waterfallGlitter 7s linear infinite, mistGlow 9s ease-in-out infinite alternate;
+}
+@keyframes landscapeBreath{0%{background-position:center 43%;background-size:100% 108%}100%{background-position:center 55%;background-size:105% 114%}}
+@keyframes mistDrift{0%{opacity:.68;background-position:0 0}100%{opacity:1;background-position:18px 0}}
+@keyframes waterfallGlitter{0%{background-position:0 -80%,0 0,0 0,0 0,0 0}100%{background-position:0 180%,0 0,0 0,0 0,0 0}}
+@keyframes mistGlow{0%{filter:brightness(.96)}100%{filter:brightness(1.12)}}
+@media(prefers-reduced-motion:reduce){.hero,.hero:before,.hero:after{animation:none!important}}
+
 </style></head>
 <body>
 <div class="cover texture" id="cover"><div class="cover-content"><div class="cover-kicker">The Wedding Of</div><div class="cover-title">Dimas <em>&amp;</em><br>Rani</div><div class="cover-date">28 · 03 · 2027</div><div class="envelope" aria-hidden="true"><div class="env-back"></div><div class="env-flap"></div><div class="env-fold"></div><div class="seal">D<span style="font-size:18px">&amp;</span>R</div></div><div class="cover-kicker">Kepada Yth. Bapak/Ibu/Saudara/i</div><div class="recipient"><b>Tamu Undangan</b>Dengan penuh hormat, kami mengundang Anda untuk hadir di hari bahagia kami.</div><button class="open-btn" onclick="openInvitation()">Ketuk Amplop Untuk Membuka</button><div class="cover-note">Mohon maaf jika terdapat kesalahan penulisan nama &amp; gelar</div></div></div>
